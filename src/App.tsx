@@ -27,6 +27,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/macon/macon-directions.webp',
     reactions: '/macon/macon-reactions.webp',
   },
+  {
+    id: 'logoboy-admin',
+    name: 'Logo Boy (Admin)',
+    description:
+      'Mũ bảo hộ vàng gắn biểu tượng bánh răng, tóc nâu bồng bềnh, kính tròn đen và áo thun xanh cổ vịt.',
+    directions: '/logoboy-admin/logoboy-admin-directions.webp',
+    reactions: '/logoboy-admin/logoboy-admin-reactions.webp',
+  },
 ]
 
 const SIZES = [
@@ -75,42 +83,42 @@ export default function App() {
               Page-mascot
             </a>
           </div>
-
-          <div className="controls">
-            <div className="pill-group" role="group" aria-label="Kích thước mascot">
-              {SIZES.map((s) => (
-                <button
-                  key={s.label}
-                  type="button"
-                  className="pill-btn"
-                  aria-pressed={size === s.value}
-                  onClick={() => setSize(s.value)}
-                >
-                  {s.label} ({s.value}px)
-                </button>
-              ))}
-            </div>
-
-            <div className="pill-group" role="group" aria-label="Giao diện nền">
-              <button
-                type="button"
-                className="pill-btn"
-                aria-pressed={!dark}
-                onClick={() => setDark(false)}
-              >
-                Light Canvas
-              </button>
-              <button
-                type="button"
-                className="pill-btn"
-                aria-pressed={dark}
-                onClick={() => setDark(true)}
-              >
-                Dark Canvas
-              </button>
-            </div>
-          </div>
         </header>
+
+        <div className="controls">
+          <div className="pill-group" role="group" aria-label="Kích thước mascot">
+            {SIZES.map((s) => (
+              <button
+                key={s.label}
+                type="button"
+                className="pill-btn"
+                aria-pressed={size === s.value}
+                onClick={() => setSize(s.value)}
+              >
+                {s.label} ({s.value}px)
+              </button>
+            ))}
+          </div>
+
+          <div className="pill-group" role="group" aria-label="Giao diện nền">
+            <button
+              type="button"
+              className="pill-btn"
+              aria-pressed={!dark}
+              onClick={() => setDark(false)}
+            >
+              Light Canvas
+            </button>
+            <button
+              type="button"
+              className="pill-btn"
+              aria-pressed={dark}
+              onClick={() => setDark(true)}
+            >
+              Dark Canvas
+            </button>
+          </div>
+        </div>
 
         <section className="grid" aria-label="Bộ sưu tập mascot">
           {MASCOTS.map((m) => (

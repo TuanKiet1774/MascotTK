@@ -19,6 +19,7 @@ mascot/
 ├── characters/                  # Sprite sheet PNG gốc (directions.png, reactions.png)
 ├── public/
 │   ├── logoboy/                 # Atlas WebP của Logo Boy
+│   ├── logoboy-admin/           # Atlas WebP của Logo Boy (Admin)
 │   ├── macon/                   # Atlas WebP của Macon-SGP
 │   ├── tuankiet/                # Atlas WebP của Tuankiet
 │   ├── favicon.ico              # Bộ favicon và site.webmanifest

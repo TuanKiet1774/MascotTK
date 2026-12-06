@@ -63,9 +63,10 @@ body {
   align-items: center;
   text-align: center;
   gap: 16px;
-  padding: 28px 24px;
+  padding: 28px 24px 16px;
   background: var(--nb-surface);
   border: var(--nb-border);
+  border-bottom: 0;
   box-shadow: 7px 7px 0 var(--nb-ink);
 }
 
@@ -168,11 +169,22 @@ body {
 }
 
 .controls {
+  position: relative;
+  z-index: 1;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
-  margin-top: 4px;
+  margin-top: -36px;
+  padding: 0 24px 28px;
+  background: var(--nb-surface);
+  border: var(--nb-border);
+  border-top: 0;
+  box-shadow: 7px 7px 0 var(--nb-ink);
+}
+
+.page--dark .controls {
+  box-shadow: 7px 7px 0 var(--nb-yellow);
 }
 
 .pill-group {
@@ -226,7 +238,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
   gap: 28px;
 }
 
@@ -671,4 +683,92 @@ body {
 
 .tok-str {
   color: #ffe89e;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 16px 12px 56px;
+  }
+
+  .shell {
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 18px 12px;
+    gap: 14px;
+    border-bottom: var(--nb-border);
+    box-shadow: 5px 5px 0 var(--nb-ink);
+  }
+
+  .page--dark .hero {
+    box-shadow: 5px 5px 0 var(--nb-yellow);
+  }
+
+  .hero-actions {
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .action-btn {
+    flex: 1 1 0;
+    min-width: 0;
+    justify-content: center;
+    padding: 7px 6px;
+    font-size: 11px;
+    gap: 5px;
+    white-space: nowrap;
+    box-shadow: 3px 3px 0 #121212;
+  }
+
+  .page--dark .action-btn,
+  .page--dark .action-btn--primary {
+    box-shadow: 3px 3px 0 var(--nb-ink);
+  }
+
+  .controls {
+    position: sticky;
+    top: 8px;
+    z-index: 30;
+    margin-top: 0;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 5px;
+    width: 100%;
+    padding: 5px;
+    background: var(--nb-surface);
+    border: 2.5px solid var(--nb-ink);
+    box-shadow: 4px 4px 0 var(--nb-ink);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .page--dark .controls {
+    box-shadow: 4px 4px 0 var(--nb-yellow);
+  }
+
+  .controls::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pill-group {
+    flex-shrink: 0;
+    padding: 2px;
+    gap: 2px;
+    border-width: 2px;
+    box-shadow: none;
+  }
+
+  .pill-btn {
+    padding: 5px;
+    font-size: 10px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
 }
