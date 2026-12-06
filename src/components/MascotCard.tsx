@@ -1,4 +1,4 @@
-import { Mascot } from 'page-mascot'
+import { Mascot } from './Mascot'
 import type { MascotEntry } from '../types'
 
 export type MascotCardProps = {

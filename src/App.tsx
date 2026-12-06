@@ -19,6 +19,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/tuankiet/tuankiet-directions.webp',
     reactions: '/tuankiet/tuankiet-reactions.webp',
   },
+  {
+    id: 'macon',
+    name: 'Macon-SGP',
+    description:
+      'Mũ trùm đen có sừng viền vàng kèm huy hiệu SGP, mắt vàng hổ phách, răng nanh nhỏ và giáp ngực ngôi sao.',
+    directions: '/macon/macon-directions.webp',
+    reactions: '/macon/macon-reactions.webp',
+  },
 ]
 
 const SIZES = [

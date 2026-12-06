@@ -2,6 +2,8 @@
 
 Ứng dụng Vite + React + TypeScript trưng bày các mascot tương tác sử dụng component `<Mascot />` từ thư viện [`page-mascot`](https://www.npmjs.com/package/page-mascot). Các nhân vật tự động xoay đầu theo vị trí con trỏ chuột và phản hồi biểu cảm khi bạn click vào.
 
+![alt text](demo.png)
+
 ## Tính năng hiện có
 
 - **Theo dõi con trỏ chuột**: Tất cả mascot trên trang cùng nhìn về hướng con trỏ chuột theo thời gian thực.
@@ -17,6 +19,7 @@ mascot/
 ├── characters/                  # Sprite sheet PNG gốc (directions.png, reactions.png)
 ├── public/
 │   ├── logoboy/                 # Atlas WebP của Logo Boy
+│   ├── macon/                   # Atlas WebP của Macon-SGP
 │   ├── tuankiet/                # Atlas WebP của Tuankiet
 │   ├── favicon.ico              # Bộ favicon và site.webmanifest
 │   └── ...

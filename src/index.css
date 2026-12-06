@@ -50,7 +50,7 @@ body {
 }
 
 .shell {
-  max-width: 960px;
+  max-width: 1080px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -226,7 +226,7 @@ body {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 28px;
 }
 
@@ -431,10 +431,74 @@ body {
 
 .modal-desc {
   margin: 0;
+  flex: 1;
+  min-width: 200px;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.5;
   color: var(--nb-muted);
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.modal-download {
+  flex-shrink: 0;
+}
+
+.modal-download:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.modal--zoom {
+  width: min(520px, 100%);
+}
+
+.reaction-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.reaction-btn {
+  border: 2px solid var(--nb-ink);
+  border-radius: 0;
+  background: var(--nb-paper);
+  color: var(--nb-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 5px 10px;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--nb-ink);
+  transition: transform 90ms ease, box-shadow 90ms ease, background-color 120ms ease;
+}
+
+.page--dark .reaction-btn {
+  background: #252833;
+}
+
+.reaction-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--nb-ink);
+  background: var(--nb-sky);
+  color: #121212;
+}
+
+.reaction-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--nb-ink);
+}
+
+.reaction-btn[aria-pressed='true'] {
+  background: var(--nb-yellow);
+  color: #121212;
 }
 
 .modal--guide {
