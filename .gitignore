@@ -1,0 +1,16 @@
+# Không push folder node_modules
+node_modules/
+
+# Không push file môi trường
+.env
+.env.local
+
+# Không push folder build
+dist/
+build/
+
+# Không push file log
+*.log
+
+# Không push một file cụ thể
+config.json
