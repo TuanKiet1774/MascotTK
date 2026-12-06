@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "page-mascot": "^0.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

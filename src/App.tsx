@@ -1,28 +1,22 @@
 import { useState } from 'react'
-import { Mascot } from 'page-mascot'
-
-type MascotEntry = {
-  id: string
-  name: string
-  description: string
-  directions: string
-  reactions: string
-}
+import { MascotCard } from './components/MascotCard'
+import { MascotModal } from './components/MascotModal'
+import type { MascotEntry } from './types'
 
 const MASCOTS: MascotEntry[] = [
   {
     id: 'logo',
     name: 'Logo Boy',
     description: 'Messy dark-brown hair, round dark frames, warm blush, and a muted teal tee.',
-    directions: '/mascots/logo-directions.webp',
-    reactions: '/mascots/logo-reactions.webp',
+    directions: '/logoboy/logo-directions.webp',
+    reactions: '/logoboy/logo-reactions.webp',
   },
   {
     id: 'tuankiet',
     name: 'Tuankiet',
     description: 'Short textured black hair, rectangular black glasses, and a charcoal crew-neck tee.',
-    directions: '/mascots/tuankiet-directions.webp',
-    reactions: '/mascots/tuankiet-reactions.webp',
+    directions: '/tuankiet/tuankiet-directions.webp',
+    reactions: '/tuankiet/tuankiet-reactions.webp',
   },
 ]
 
@@ -35,17 +29,12 @@ const SIZES = [
 export default function App() {
   const [size, setSize] = useState<number>(160)
   const [dark, setDark] = useState(false)
-  const [boops, setBoops] = useState<Record<string, number>>({})
-
-  const handleBoop = (id: string) => {
-    setBoops((prev) => ({ ...prev, [id]: (prev[id] ?? 0) + 1 }))
-  }
+  const [expanded, setExpanded] = useState<MascotEntry | null>(null)
 
   return (
     <main className={dark ? 'page page--dark' : 'page'}>
       <div className="shell">
         <header className="hero">
-          <span className="eyebrow">Page Mascot Collection · {MASCOTS.length} Characters</span>
           <h1 className="title">Interactive Mascot Studio</h1>
           <p className="subtitle">
             Move your cursor anywhere on the page to make every character look toward it. Click any
@@ -90,36 +79,12 @@ export default function App() {
 
         <section className="grid" aria-label="Mascot gallery">
           {MASCOTS.map((m) => (
-            <article key={m.id} className="card">
-              <div
-                className="stage"
-                onClick={(e) => {
-                  if (e.target instanceof Element && e.target.closest('button')) {
-                    handleBoop(m.id)
-                  }
-                }}
-              >
-                <Mascot
-                  directions={m.directions}
-                  reactions={m.reactions}
-                  size={size}
-                  label={m.name}
-                />
-              </div>
-              <div className="card-header">
-                <h2 className="card-title">{m.name}</h2>
-                <span className="boop-badge">Boops: {boops[m.id] ?? 0}</span>
-              </div>
-              <p className="card-desc">{m.description}</p>
-            </article>
+            <MascotCard key={m.id} mascot={m} size={size} onExpand={setExpanded} />
           ))}
         </section>
-
-        <p className="tip">
-          Tip: click 4+ times quickly on a mascot for a dizzy reaction, or toggle Dark Canvas to
-          inspect the transparent edges and bottom fade.
-        </p>
       </div>
+
+      <MascotModal mascot={expanded} onClose={() => setExpanded(null)} />
     </main>
   )
 }
