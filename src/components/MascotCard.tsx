@@ -14,8 +14,8 @@ export function MascotCard({ mascot, size = 160, onExpand }: MascotCardProps) {
         <button
           type="button"
           className="expand-btn"
-          aria-label={`Zoom ${mascot.name}`}
-          title={`Expand ${mascot.name}`}
+          aria-label={`Phóng to ${mascot.name}`}
+          title={`Phóng to ${mascot.name}`}
           onClick={() => onExpand(mascot)}
         >
           <i className="fa-solid fa-expand" aria-hidden="true" />

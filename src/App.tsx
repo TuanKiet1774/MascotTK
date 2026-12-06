@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { MakeOwnModal } from './components/MakeOwnModal'
 import { MascotCard } from './components/MascotCard'
 import { MascotModal } from './components/MascotModal'
 import type { MascotEntry } from './types'
@@ -7,14 +8,14 @@ const MASCOTS: MascotEntry[] = [
   {
     id: 'logo',
     name: 'Logo Boy',
-    description: 'Messy dark-brown hair, round dark frames, warm blush, and a muted teal tee.',
+    description: 'Tóc nâu sẫm bồng bềnh, kính gọng tròn tối màu, má hồng ấm áp và áo thun xanh cổ vịt trầm.',
     directions: '/logoboy/logo-directions.webp',
     reactions: '/logoboy/logo-reactions.webp',
   },
   {
     id: 'tuankiet',
     name: 'Tuankiet',
-    description: 'Short textured black hair, rectangular black glasses, and a charcoal crew-neck tee.',
+    description: 'Tóc đen tỉa gọn, kính gọng chữ nhật đen và áo thun cổ tròn màu than.',
     directions: '/tuankiet/tuankiet-directions.webp',
     reactions: '/tuankiet/tuankiet-reactions.webp',
   },
@@ -30,19 +31,45 @@ export default function App() {
   const [size, setSize] = useState<number>(160)
   const [dark, setDark] = useState(false)
   const [expanded, setExpanded] = useState<MascotEntry | null>(null)
+  const [showMakeOwn, setShowMakeOwn] = useState(false)
 
   return (
     <main className={dark ? 'page page--dark' : 'page'}>
       <div className="shell">
         <header className="hero">
           <h1 className="title">Interactive Mascot Studio</h1>
-          <p className="subtitle">
-            Move your cursor anywhere on the page to make every character look toward it. Click any
-            mascot to boop them, or click rapidly to make them dizzy.
-          </p>
+
+          <div className="hero-actions">
+            <a
+              className="action-btn"
+              href="https://github.com/TuanKiet1774"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="fa-brands fa-github" aria-hidden="true" />
+              My Github
+            </a>
+            <button
+              type="button"
+              className="action-btn action-btn--primary"
+              onClick={() => setShowMakeOwn(true)}
+            >
+              <i className="fa-solid fa-wand-magic-sparkles" aria-hidden="true" />
+              Make own
+            </button>
+            <a
+              className="action-btn"
+              href="https://koboyo.com/page-mascot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true" />
+              Page-mascot
+            </a>
+          </div>
 
           <div className="controls">
-            <div className="pill-group" role="group" aria-label="Mascot size">
+            <div className="pill-group" role="group" aria-label="Kích thước mascot">
               {SIZES.map((s) => (
                 <button
                   key={s.label}
@@ -56,7 +83,7 @@ export default function App() {
               ))}
             </div>
 
-            <div className="pill-group" role="group" aria-label="Surface theme">
+            <div className="pill-group" role="group" aria-label="Giao diện nền">
               <button
                 type="button"
                 className="pill-btn"
@@ -77,7 +104,7 @@ export default function App() {
           </div>
         </header>
 
-        <section className="grid" aria-label="Mascot gallery">
+        <section className="grid" aria-label="Bộ sưu tập mascot">
           {MASCOTS.map((m) => (
             <MascotCard key={m.id} mascot={m} size={size} onExpand={setExpanded} />
           ))}
@@ -85,6 +112,7 @@ export default function App() {
       </div>
 
       <MascotModal mascot={expanded} onClose={() => setExpanded(null)} />
+      <MakeOwnModal open={showMakeOwn} onClose={() => setShowMakeOwn(false)} />
     </main>
   )
 }

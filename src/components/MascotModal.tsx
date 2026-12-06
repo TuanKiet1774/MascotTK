@@ -38,7 +38,7 @@ export function MascotModal({ mascot, size = 300, onClose }: MascotModalProps) {
           <button
             type="button"
             className="modal-close"
-            aria-label="Close modal"
+            aria-label="Đóng hộp thoại"
             onClick={onClose}
           >
             <i className="fa-solid fa-xmark" aria-hidden="true" />
