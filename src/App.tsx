@@ -35,6 +35,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/logoboy-admin/logoboy-admin-directions.webp',
     reactions: '/logoboy-admin/logoboy-admin-reactions.webp',
   },
+  {
+    id: 'flash-sen',
+    name: 'Flash Sen',
+    description:
+      'Tóc trắng vuốt ngược điểm vệt lửa cam đỏ, giáp đen viền đỏ cùng huy hiệu tròn vàng cam.',
+    directions: '/flash-sen/flash-sen-directions.webp',
+    reactions: '/flash-sen/flash-sen-reactions.webp',
+  },
 ]
 
 const SIZES = [

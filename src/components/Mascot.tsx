@@ -207,6 +207,7 @@ export function Mascot(props: MascotProps) {
         appearance: 'none',
         cursor: 'pointer',
         userSelect: 'none',
+        WebkitTapHighlightColor: 'transparent',
       }}
     >
       <span

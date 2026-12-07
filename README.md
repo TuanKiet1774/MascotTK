@@ -18,6 +18,7 @@
 mascot/
 ├── characters/                  # Sprite sheet PNG gốc (directions.png, reactions.png)
 ├── public/
+│   ├── flash-sen/               # Atlas WebP của Flash Sen
 │   ├── logoboy/                 # Atlas WebP của Logo Boy
 │   ├── logoboy-admin/           # Atlas WebP của Logo Boy (Admin)
 │   ├── macon/                   # Atlas WebP của Macon-SGP

@@ -25,6 +25,22 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2.5px solid var(--nb-ink);
+  outline-offset: 2px;
+}
+
 .page {
   min-height: 100vh;
   padding: 44px 24px 72px;
