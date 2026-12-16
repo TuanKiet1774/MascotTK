@@ -43,6 +43,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/flash-sen/flash-sen-directions.webp',
     reactions: '/flash-sen/flash-sen-reactions.webp',
   },
+  {
+    id: 'bpoly',
+    name: 'BPOLY',
+    description:
+      'Chiến binh Ong siêu anh hùng với mũ giáp vàng cam, kính cam trong suốt, cầu vai đỏ và huy hiệu chữ F trước ngực.',
+    directions: '/bpoly/bpoly-directions.webp',
+    reactions: '/bpoly/bpoly-reactions.webp',
+  },
 ]
 
 const SIZES = [
