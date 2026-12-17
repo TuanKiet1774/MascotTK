@@ -59,6 +59,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/boomie/boomie-directions.webp',
     reactions: '/boomie/boomie-reactions.webp',
   },
+  {
+    id: 'starbea',
+    name: 'StarBeA',
+    description:
+      'Cậu bé chibi tóc xoăn đỏ thẫm, đôi mắt đỏ rực, hình ngôi sao hồng cam trên hai má và áo đấu đen viền đỏ.',
+    directions: '/starbea/starbea-directions.webp',
+    reactions: '/starbea/starbea-reactions.webp',
+  },
 ]
 
 const SIZES = [
