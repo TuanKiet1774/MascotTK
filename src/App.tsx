@@ -51,6 +51,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/bpoly/bpoly-directions.webp',
     reactions: '/bpoly/bpoly-reactions.webp',
   },
+  {
+    id: 'boomie',
+    name: 'Boomie',
+    description:
+      'Chú sói xám lông xù với vết sẹo dọc qua mắt phải, đôi mắt đỏ rực và áo hoodie đỏ viền dây rút tối màu.',
+    directions: '/boomie/boomie-directions.webp',
+    reactions: '/boomie/boomie-reactions.webp',
+  },
 ]
 
 const SIZES = [
