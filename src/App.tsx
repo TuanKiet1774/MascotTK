@@ -13,13 +13,6 @@ const MASCOTS: MascotEntry[] = [
     reactions: '/logoboy/logo-reactions.webp',
   },
   {
-    id: 'tuankiet',
-    name: 'Tuankiet',
-    description: 'Tóc đen tỉa gọn, kính gọng chữ nhật đen và áo thun cổ tròn màu than.',
-    directions: '/tuankiet/tuankiet-directions.webp',
-    reactions: '/tuankiet/tuankiet-reactions.webp',
-  },
-  {
     id: 'macon',
     name: 'Macon-SGP',
     description:
@@ -74,6 +67,14 @@ const MASCOTS: MascotEntry[] = [
       'Tóc bob vàng bạch kim mái thưa, mắt nâu ấm áp, dây chuyền vàng mảnh và áo đấu trắng cổ V viền tối màu.',
     directions: '/ngan-butter/ngan-butter-directions.webp',
     reactions: '/ngan-butter/ngan-butter-reactions.webp',
+  },
+  {
+    id: 'shizuka',
+    name: 'Shizuka',
+    description:
+      'Tóc đen tết hai bên kèm kẹp bướm trắng bạc, mắt nâu tròn ấm áp, dây chuyền vàng mảnh và áo đấu trắng cổ V viền tối màu.',
+    directions: '/shizuka/shizuka-directions.webp',
+    reactions: '/shizuka/shizuka-reactions.webp',
   },
 ]
 
