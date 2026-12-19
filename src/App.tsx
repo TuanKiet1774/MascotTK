@@ -67,6 +67,14 @@ const MASCOTS: MascotEntry[] = [
     directions: '/starbea/starbea-directions.webp',
     reactions: '/starbea/starbea-reactions.webp',
   },
+  {
+    id: 'ngan-butter',
+    name: 'Ngân Butter',
+    description:
+      'Tóc bob vàng bạch kim mái thưa, mắt nâu ấm áp, dây chuyền vàng mảnh và áo đấu trắng cổ V viền tối màu.',
+    directions: '/ngan-butter/ngan-butter-directions.webp',
+    reactions: '/ngan-butter/ngan-butter-reactions.webp',
+  },
 ]
 
 const SIZES = [
